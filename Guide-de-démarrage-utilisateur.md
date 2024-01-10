@@ -1,6 +1,6 @@
 # Guide de Démarrage Utilisateur
 
-Ce guide offre une vue d'ensemble des principales fonctionnalités et présente les étapes pour utiliser efficacement utiliser celle-ci.
+Ce guide offre une vue d'ensemble des principales fonctionnalités et présente les étapes efficacement utiliser celle-ci.
 
 Voici un aperçu des différentes fonctionnalités qui seront détaillées :
 1. Créer un compte utilisateur
