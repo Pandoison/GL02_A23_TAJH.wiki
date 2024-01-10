@@ -2,6 +2,16 @@
 
 Ce guide offre une vue d'ensemble des principales fonctionnalités et présente les étapes pour utiliser efficacement utiliser celle-ci.
 
+Voici un aperçu des différentes fonctionnalités qui seront détaillées :
+1. Créer un compte utilisateur
+2. Génération de fichier d’identification au format Vcard
+3. Connexion et déconnexion
+4. Gestion de la base de questions
+5. Création d’un examen
+6. Attribution des examens aux élèves
+7. Participation des étudiants aux examens
+
+
 ## 1. Créer un Compte Utilisateur
 
 Pour créer votre compte, suivez ces étapes :
@@ -44,9 +54,9 @@ En tant que professeur :
 
 Pour les professeurs :
 
-> *     Choisissez l'option 2 après connexion.
-> *     Sélectionnez l'examen.
-> *     Attribuez-le aux élèves désignés.
+*     Choisissez l'option 2 après connexion.
+*     Sélectionnez l'examen.
+*     Attribuez-le aux élèves désignés.
 
 ## 7. Participation des Étudiants aux Examens
 
