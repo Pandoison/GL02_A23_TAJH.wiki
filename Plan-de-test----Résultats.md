@@ -1,0 +1,1 @@
+Voici le lien hypertexte vers notre document partagé : [Plan de tests + Resultats](https://docs.google.com/document/d/1kS3ZSEY8aw3T562_Bxr5DGe5udqZ2EtynzUTA03unLI/edit?usp=sharing)
